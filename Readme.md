@@ -28,3 +28,23 @@ To understand Git and GitHub version control workflows and usage.
 
 
 
+\## Commands Used
+
+\- git clone
+
+\- git status
+
+\- git add
+
+\- git commit
+
+\- git branch
+
+\- git checkout
+
+\- git push
+
+\- git merge
+
+
+
