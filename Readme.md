@@ -10,9 +10,9 @@ This repository contains my hands-on practice of Git and GitHub.
 
 \- Basic Terminologies like git, GitHub, and branching
 
-\- Git configuration and setup
+\- Git basics and configuration
 
-\- Creating and cloning repositories
+\- Working with GitHub repositories 
 
 \- Staging and committing changes
 
@@ -25,6 +25,4 @@ This repository contains my hands-on practice of Git and GitHub.
 \## Purpose
 
 To understand Git and GitHub version control workflows and usage.
-
-
 
